@@ -27,7 +27,7 @@ import org.cp.elements.util.CollectionUtils;
  * @author John Blum
  * @param <T> {@link Class type} of {@link Object} to {@literal compose}.
  * @see java.lang.FunctionalInterface
- * @see <a href="https://en.wikipedia.org/wiki/Composite_pattern">Compsite Software Design Pattern</a>
+ * @see <a href="https://en.wikipedia.org/wiki/Composite_pattern">Composite Software Design Pattern</a>
  * @since 1.0.0
  */
 @FunctionalInterface
