@@ -16,8 +16,11 @@
 package org.cp.elements.lang;
 
 /**
- * Interface defineing a contract for {@link Object objects} whose {@link Class types}
+ * Interface defining a contract for {@link Object objects} whose {@link Class types}
  * implement the {@literal Builder Software Design Pattern}.
+ * <p>
+ * The {@literal Builder pattern} is used to encapsulate the logic used to construct an {@link Object object}
+ * of a complex {@link Class type}. The construction logic often requires a multi-step process.
  *
  * @author John Blum
  * @param <T> {@link Class type} of {@link Object} to {@literal build}.
