@@ -21,7 +21,7 @@ import org.cp.elements.lang.annotation.Nullable;
 
 /**
  * Interface defining a contract for {@link Object objects} whose {@link Class type} implements this interface
- * in order to walk an {@link Object} graph to perform some operation or make some evaluation of particular
+ * in order to walk an {@link Object} graph to perform targeted operation or make an evaluation on particular
  * {@link Object objects} or {@link Class types} of {@link Object objects}.
  * <p>
  * The {@link Visitor} interface is a definition of the {@literal Visitor Software Design Pattern}, used to
