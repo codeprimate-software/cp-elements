@@ -173,29 +173,37 @@
 
   <profiles>
     <profile>
-      <id>java24</id>
+      <id>java25</id>
       <activation>
-        <jdk>[24,)</jdk>
+        <jdk>[25,26)</jdk>
       </activation>
       <properties>
-        <java.version>24</java.version>
+        <java.version>25</java.version>
         <maven.compiler.release>${java.version}</maven.compiler.release>
       </properties>
-    </profile>
-    <profile>
-      <id>java23</id>
-      <activation>
-        <jdk>[23,24)</jdk>
-      </activation>
-      <properties>
-        <java.version>23</java.version>
-        <maven.compiler.release>${java.version}</maven.compiler.release>
-      </properties>
+      <build>
+        <plugins>
+          <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-compiler-plugin</artifactId>
+            <version>${maven-compiler-plugin.version}</version>
+            <configuration>
+              <annotationProcessorPaths>
+                <path>
+                  <groupId>org.projectlombok</groupId>
+                  <artifactId>lombok</artifactId>
+                  <version>${lombok.version}</version>
+                </path>
+              </annotationProcessorPaths>
+            </configuration>
+          </plugin>
+        </plugins>
+      </build>
     </profile>
     <profile>
       <id>java21</id>
       <activation>
-        <jdk>[21,23)</jdk>
+        <jdk>[21,25)</jdk>
       </activation>
       <properties>
         <java.version>21</java.version>
