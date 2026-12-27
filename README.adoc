@@ -87,8 +87,8 @@ Codeprimate Elements has comprehensive documentation:
 == Requirements
 
 1. Baseline is Java SE (JDK/JRE) 21.
-2. Built with Oracle JDK 21.0.6 2025-01-21 LTS (build 21.0.6+8-LTS-188)
-3. Builds and supports Elements up to Java 23 2025-01-21 LTS (build 23.0.2+7-58)
+2. Built with Oracle JDK 21.0.12 on 2026-07-21 LTS (build 21.0.12+7-LTS-205)
+3. Builds and supports Elements up to Java 25 on 2026-11-17 LTS (build 25.0.5.1+4-LTS-20)
 
 [[support]]
 == Supports
