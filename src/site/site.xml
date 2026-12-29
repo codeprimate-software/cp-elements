@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site xmlns="http://maven.apache.org/SITE/2.2.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://maven.apache.org/SITE/2.2.0 https://maven.apache.org/xsd/site-2.2.0.xsd"
+      name="${project.name}">
+
+  <skin>
+    <groupId>org.apache.maven.skins</groupId>
+    <artifactId>maven-fluido-skin</artifactId>
+    <version>2.1.0</version>
+  </skin>
+
+  <publishDate position="navigation-top"/>
+
+  <version position="navigation-top"/>
+
+  <body>
+    <links>
+      <item name="Apache" href="https://www.apache.org/"/>
+    </links>
+    <menu name="Overview">
+      <item name="Project Info" href="project-info.html"/>
+      <item name="About" href="index.html"/>
+    </menu>
+    <menu name="Project">
+      <item name="Team" href="team.html"/>
+      <item name="Summary" href="summary.html"/>
+      <item name="Licenses" href="licenses.html"/>
+      <item name="Issue Management" href="issue-management.html"/>
+      <item name="Source Xref" href="xref/index.html"/>
+      <item name="Test Source Xref" href="xref-test/index.html"/>
+      <item name="Dependency Info" href="dependency-info.html"/>
+      <item name="Dependencies" href="dependencies.html"/>
+      <item name="Dependency Management" href="dependency-management.html"/>
+      <item name="Distribution Management" href="distribution-management.html"/>
+      <item name="Plugins" href="plugins.html"/>
+    </menu>
+    <menu name="Reports">
+      <item name="Changelog" href="changelog.html"/>
+      <item name="Developer Activity" href="dev-activity.html"/>
+      <item name="File Activity" href="file-activity.html"/>
+      <item name="Checkstyle" href="checkstyle.html"/>
+      <item name="CPD" href="cpd.html"/>
+      <item name="PMD" href="pmd.html"/>
+      <item name="Surefire" href="surefire.html"/>
+      <item name="Jacoco" href="jacoco/index.html"/>
+    </menu>
+  </body>
+</site>
