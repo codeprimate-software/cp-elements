@@ -3,6 +3,35 @@ Codeprimate Elements changelog.txt
 https://github.com/codeprimate-software/cp-elements/blob/master/changelog.txt
 
 
+3.0.0-RC1 - 2026-December-29
+----------------------------
+Release Codeprimate Elements 3.0.0-RC1 on the Java 21 baseline
+
+* Builds and supports Elements on Java 21.0.12 (JDK) 2026-07-21 LTS (build 21.0.12+7-LTS-205).
+* Builds and supports Elements up to Java 25.0.5.1 (JDK) 2026-11-17 LTS (build 25.0.5.1+4-LTS-20).
+* Creates new BalancedIdentifierSequence implementation of IdentifierSequence.
+* Creates new Identifier ADT modeling a literal identifier uniquely identifying a class of objects.
+* Renames ThrowableConsumer to ThrowingConsumer.
+* Renames ThrowableFunction to ThrowingFunction.
+* Renames ThrowableSupplier to ThrowingSupplier.
+* Adds by attribute to @Generated annotation.
+* Adds because(message, cause) factory method to AssertionException.
+* Adds new safeConsumer(:Consumer) method to ThrowingConsumer.
+* Adds getSafely() method to ThrowingSupplier
+* Adds new safeSupplier(:Supplier) method to ThrowingSupplier.
+* Adds from(:Stream<T>) factory method to Streamable.
+* Adds find(:Predicate<T>) method to Streamable.
+* Adds filter(:Predicate<T>) method to Streamable.
+* Adds isEmpty() and isNotEmpty() methods to Streamable.
+* Adds size() method to Streamable.
+* Adds toList() and toSet() methods to Streamable.
+* Upgrades to Apache Maven 3.10.3
+* Upgrades to Asciidoctor Maven Plugin 3.3.0
+* Upgrades to Codeprimate Build 3.1.0
+* Upgrades to Build Helper Maven Plugin 3.9.0
+* Upgrades to DataFaker 3.0.0
+* Upgrades to Maven Site Plugin 3.22.0
+
 3.0.0-M1 - 2025-April-12
 ------------------------
 Release Codeprimate Elements 3.0.0-M1 with a Java 21 baseline and early support for Virtual Threads.
