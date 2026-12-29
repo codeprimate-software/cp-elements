@@ -1,6 +1,6 @@
 [[codeprimate-elements]]
 = Codeprimate Elements
-:version: 3.0.0-RC1
+:version: 3.0.0-SNAPSHOT
 
 _Java Simplified. Useful Constructs and Extensions for the Java Platform._
 
