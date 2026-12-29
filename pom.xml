@@ -82,11 +82,13 @@
 
   <properties>
     <java-module-name>codeprimate.elements</java-module-name>
+    <project.build.outputTimestamp>${maven.build.timestamp}</project.build.outputTimestamp>
     <apache-commons-lang3.version>3.22.0</apache-commons-lang3.version>
     <build-helper-maven-plugin.version>3.9.0</build-helper-maven-plugin.version>
     <changelog-start-date>2025-04-05</changelog-start-date>
     <changelog-end-date>2025-04-13</changelog-end-date>
     <datafaker.version>3.0.0</datafaker.version>
+    <maven-site-plugin.version>3.22.0</maven-site-plugin.version>
   </properties>
 
   <build>
