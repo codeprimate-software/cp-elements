@@ -33,7 +33,7 @@
   <rule ref="category/java/bestpractices.xml/AbstractClassWithoutAbstractMethod">
     <properties>
       <property name="violationSuppressXPath"
-                value="Assert|Constants|ThrowableAssertions|.+Exception|.+Extension(s)??|.+Factory|.+Utils"/>
+                value=".[matches(@SimpleName, '^(Assert|Constants|ThrowableAssertions|.+Exception|.+Extensions?|.+Factory|.+Utils)$')]"/>
     </properties>
   </rule>
 
@@ -43,9 +43,9 @@
     </properties>
   </rule>
 
-  <rule ref="category/java/bestpractices.xml/JUnit4TestShouldUseTestAnnotation">
+  <rule ref="category/java/bestpractices.xml/UnitTestShouldUseTestAnnotation">
     <properties>
-      <property name="testClassPattern" value="^(?!.*Tester).+(Test|Tests)$"/>
+      <property name="testClassPattern" value="^.+(Test|Tests)$"/>
     </properties>
   </rule>
 
