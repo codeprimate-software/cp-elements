@@ -1,12 +1,12 @@
 To perform a release of the Codeprimate Elements (cp-elements) project, run the following script:
 
-0. Set project's Major, Minor, Maintenance [and Version Qualifier] for the release in pom.xml.
+0. Set project's Major, Minor, Maintenance / Patch [and Version Qualifier] for the release in pom.xml.
 
-Version Qualifier is 1 of: [ SNAPSHOT, M# (Milestone #; e.g. M2), RC# (Release Candidate #; e.g. RC1) ]
+Version Qualifier is 1 of: [ SNAPSHOT, M#, RC# ], where M# is Milestone #, such as M2, and RC# is Release Candidate #; such as RC1.
 
-For example: 2.0.0-SNAPSHOT, 2.0.0-M1, 2.0.0-RC1, 2.0.0, 2.0.1
+For example: 2.0.0-SNAPSHOT, 2.0.0-M1, 2.0.0-RC1, 2.0.0, 2.0.1, 2.0.2, ..., 2.1.0, 2.1.1, 2.1.2, ...
 
-1. Build with all supported JDK [LTS] versions from baseline forward, for example: [ JDK17, JDK21, JDK22, ... ].
+1. Build with all supported JDK [LTS] versions from baseline forward, for example: [ JDK17, JDK21, JDK25, JDK27, ... ].
 
 2. mvn -P code-analysis,docs,prepare-release clean install site
 
