@@ -84,6 +84,7 @@
     <java-module-name>codeprimate.elements</java-module-name>
     <project.build.outputTimestamp>${maven.build.timestamp}</project.build.outputTimestamp>
     <apache-commons-lang3.version>3.22.0</apache-commons-lang3.version>
+    <asciidoctor-maven-plugin.version>3.3.0</asciidoctor-maven-plugin.version>
     <build-helper-maven-plugin.version>3.9.0</build-helper-maven-plugin.version>
     <changelog-start-date>2025-04-05</changelog-start-date>
     <changelog-end-date>2025-04-13</changelog-end-date>
