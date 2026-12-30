@@ -1,2 +1,2 @@
 #!/bin/bash
-mvnw asciidoctor:process-asciidoc
+mvnw -P docs generate-resources
