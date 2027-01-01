@@ -18,14 +18,14 @@
 
   <name>Elements</name>
   <description>
-    Java Simplified. Useful Constructs and Extensions for the Java Platform.
+    Java Simplified. Useful constructs and extensions for the Java Platform.
 
-    Codeprimate Elements (a.k.a. cp-elements) is a Java library and micro-framework used to simplify
-    the development of software applications written in Java. Elements packages several APIs into one
-    library in order to address various application concerns and aspects of software design and development
-    collectively and conveniently. Elements is a highly simple, yet robust and proven library built on
-    solid OO principles, software design patterns and best practices to effectively solve common
-    and reoccurring problems in software development.
+    Codeprimate Elements (a.k.a. cp-elements) is a Java library and application framework used to simplify
+    the development of software applications written in Java. Elements collectively and conveniently packages
+    several APIs into one single library to resolve various application concerns and aspects of software design
+    and development. Elements is a highly simple, yet robust and proven library built on solid OO principles,
+    software design patterns and best practices to effectively solve common and reoccurring problems
+    in software development.
 
     Write better Java!
   </description>
@@ -35,7 +35,7 @@
   <licenses>
     <license>
       <name>Apache License, Version 2.0</name>
-      <url>http://www.apache.org/licenses/LICENSE-2.0</url>
+      <url>https://www.apache.org/licenses/LICENSE-2.0</url>
       <comments>
         Copyright 2011-Present Author or Authors.
 
@@ -56,7 +56,7 @@
 
   <organization>
     <name>Codeprimate.org</name>
-    <url>http://www.codeprimate.org/</url>
+    <url>https://www.codeprimate.org/</url>
   </organization>
 
   <developers>
@@ -65,7 +65,7 @@
       <name>John J. Blum</name>
       <email>john dot blum at codeprimate dot org</email>
       <organization>Codeprimate.org</organization>
-      <organizationUrl>http://www.codeprimate.org</organizationUrl>
+      <organizationUrl>https://www.codeprimate.org</organizationUrl>
     </developer>
   </developers>
 
